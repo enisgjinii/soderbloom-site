@@ -1,0 +1,50 @@
+{
+  "name": "aluma-lite-concept",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Independent concept demo: Soderbloom's Manufacturing / Aluma-Lite website and 3D dock configurator",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "catalog:check": "vitest run tests/catalog.test.ts"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^7.0.8",
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "animejs": "^4.5.0",
+    "clsx": "^2.1.1",
+    "gsap": "^3.15.1",
+    "jspdf": "^4.2.1",
+    "lucide-react": "^1.77.0",
+    "motion": "^14.14.0",
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-hook-form": "^7.92.0",
+    "server-only": "^0.0.1",
+    "three": "^0.187.0",
+    "zod": "^4.6.7",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "camera-controls": "3.1.2",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.4.6",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.1"
+  },
+  "packageManager": "pnpm@10.28.1"
+}

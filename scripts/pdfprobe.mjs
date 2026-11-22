@@ -1,0 +1,11 @@
+import { chromium } from "@playwright/test";
+const browser = await chromium.launch();
+const page = await (await browser.newContext({ acceptDownloads: true })).newPage();
+await page.goto("http://localhost:3100/dock-configurator?preset=ramp-accessories", { waitUntil: "networkidle" });
+await page.getByTestId("request-quote").click();
+await page.waitForURL(/quote/);
+const [dl] = await Promise.all([page.waitForEvent("download"), page.getByTestId("quote-pdf").click()]);
+await dl.saveAs("/private/tmp/claude-501/quote.pdf");
+console.log(dl.suggestedFilename());
+await page.screenshot({ path: "/private/tmp/claude-501/quote-page.png", fullPage: true });
+await browser.close();

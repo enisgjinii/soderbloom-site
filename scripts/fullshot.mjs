@@ -1,0 +1,13 @@
+import { chromium } from "@playwright/test";
+const [url, out, w = "1440", h = "900"] = process.argv.slice(2);
+const browser = await chromium.launch();
+const page = await (await browser.newContext({ viewport: { width: +w, height: +h }, isMobile: +w < 700, hasTouch: +w < 700 })).newPage();
+const errs = [];
+page.on("pageerror", (e) => errs.push(e.message));
+page.on("console", (m) => m.type() === "error" && errs.push(m.text().slice(0, 200)));
+await page.goto(url, { waitUntil: "networkidle", timeout: 60000 });
+await page.waitForTimeout(1500);
+const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+await page.screenshot({ path: out, fullPage: true });
+console.log(url, "overflow:", overflow, errs.length ? errs.join(" | ") : "ok");
+await browser.close();
