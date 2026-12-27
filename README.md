@@ -103,3 +103,16 @@ configurator; real analytics (add a script in `src/app/layout.tsx`); a database/
 GSAP (ScrollTrigger) drives scroll choreography: reveals, parallax, the pinned/scrubbed "Build it" story on the home page and the word-by-word
 statement. anime.js drives the hero entrance, the animated counters and the mobile menu. Everything is skipped under
 `prefers-reduced-motion`, content is visible without JS, and the story falls back to a plain stacked list below 1024px.
+
+---
+
+## Author & maintainer
+
+**Enis Gjini** — Full-Stack Engineer & founder of [ANEN Builds](https://anenbuilds.com)  
+Kosovo · Available worldwide
+
+I build software for products that don't fit into templates — real-time 3D configurators, custom commerce platforms, business software and AI-powered tools — from the first interface to the infrastructure behind it.
+
+**Soderbloom — Aluma-Lite Concept Demo** is part of my project portfolio. It is built with Next.js, React, Three.js, Tailwind, TypeScript. See [AUTHOR.md](AUTHOR.md) for my full profile.
+
+[GitHub](https://github.com/enisgjinii) · [Portfolio](https://enis-gjini.framer.website/) · [ANEN Builds](https://anenbuilds.com) · [LinkedIn](https://linkedin.com/in/enisgjinii) · [hello@enis.dev](mailto:hello@enis.dev)
